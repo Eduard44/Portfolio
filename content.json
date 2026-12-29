@@ -48,9 +48,23 @@
       "text": "Short videos for TikTok, Reels and YouTube Shorts. Fast edits and captions that hold attention.",
       "shape": "tall",
       "projects": [
-        { "title": "Tour A, El Nido", "client": "Travel vlog, my own channel", "video": "ZI4mzpXrAJA", "did": "", "software": "", "shape": "wide" },
+        {
+          "title": "What Is Success?",
+          "client": "Podcast with Chef Akmal Anuar",
+          "video": "tjpHwOO_Bpw",
+          "did": "Found the best moments, added subtitles and motion graphics, cleaned up the audio, and added sound design and music.",
+          "software": "After Effects, DaVinci Resolve"
+        },
+        {
+          "title": "Why Innovation Is Dying",
+          "client": "Podcast with Chef Akmal Anuar",
+          "video": "KShHNc3jQEg",
+          "did": "Edited with subtitles, B-roll and background music.",
+          "software": "DaVinci Resolve"
+        },
         { "title": "Get Promoted Within 6 Months", "client": "", "video": "", "did": "", "software": "" },
         { "title": "Freelance digital marketing", "client": "", "video": "", "did": "", "software": "" },
+        { "title": "Tour A, El Nido", "client": "Travel vlog, my own channel", "video": "ZI4mzpXrAJA", "did": "", "software": "", "shape": "wide" },
         { "title": "Ballet ad", "client": "", "video": "", "did": "", "software": "" }
       ]
     },
