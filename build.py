@@ -75,7 +75,7 @@ def worklist(root, skip=None):
 def project(p, page_shape):
     shape = p.get("shape", page_shape)
     if p["video"]:
-        media = video(p["video"], p["title"], f'../assets/img/{p["video"]}.jpg', shape, p.get("loop"))
+        media = video(p["video"], p["title"], f'../assets/img/{p.get("image") or p["video"] + ".jpg"}', shape, p.get("loop"))
     elif p.get("link"):
         media = (
             f'<div class="frame {shape}"><a class="still" href="{e(p["link"])}" aria-hidden="true" tabindex="-1">'

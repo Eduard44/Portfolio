@@ -82,7 +82,7 @@
       "shape": "square",
       "projects": [
         { "title": "Console background", "client": "", "video": "40HgK8HAl1g", "did": "", "software": "" },
-        { "title": "World Chess Championship", "client": "", "video": "4AVIMkHB_G4", "did": "Animation with full sound design.", "software": "" }
+        { "title": "Animation inspired by VoiceStudio", "client": "", "video": "ZhFM6LbmXlA", "did": "", "software": "" }
       ]
     },
     {
@@ -111,6 +111,7 @@
         },
         { "title": "Logo and mascot animation", "client": "Jelyn.Creates", "video": "9kA3JmX39cE", "did": "Animated the logo and mascot for a designer's brand.", "software": "" },
         { "title": "Animation inspired by VoiceStudio", "client": "", "video": "ZhFM6LbmXlA", "did": "", "software": "" },
+        { "title": "World Chess Championship", "client": "", "video": "4AVIMkHB_G4", "did": "Animation with full sound design.", "software": "" },
         { "title": "Card Symbols Morphing", "client": "", "video": "QuTWSuHgHHg", "did": "The four card suits morph into each other in a seamless loop, back to the first one.", "software": "After Effects", "loop": true },
         { "title": "Nature Elements Morphing", "client": "", "video": "RIgUilSQS44", "did": "Water, leaf and fire morph from one to the next in a seamless loop.", "software": "", "loop": true },
         { "title": "Match Cut", "client": "", "video": "CrEZ5EHI5lw", "did": "A match swings and turns into a sword, joined by a match cut transition.", "software": "" },
@@ -124,6 +125,11 @@
       "text": "Effects, ambience and music that match the mood and give every movement weight. Best with headphones.",
       "shape": "square",
       "projects": [
+        { "title": "How Does Freelance Digital Marketing Work?", "client": "", "video": "xiMx0lyE8Zk", "image": "cinema-scene.jpg", "did": "Sound designed in every aspect of the edit.", "software": "DaVinci Resolve" },
+        { "title": "World Chess Championship", "client": "", "video": "4AVIMkHB_G4", "did": "Animation with full sound design.", "software": "" },
+        { "title": "Self-improvement challenge", "client": "Brian Urban", "video": "A8opsKvTo7w", "image": "brian-urban-square.jpg", "did": "Cleaned up the audio and added sound effects and music.", "software": "" },
+        { "title": "Valentine's Day Surprise", "client": "Personal project", "video": "PFPYDNSb1nY", "did": "", "software": "" },
+        { "title": "Animation inspired by VoiceStudio", "client": "", "video": "ZhFM6LbmXlA", "did": "", "software": "" },
         { "title": "Built for teams that ship", "client": "", "video": "MboQ29bv4EY", "did": "", "software": "" }
       ]
     }
