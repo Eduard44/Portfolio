@@ -82,7 +82,8 @@
       "shape": "square",
       "projects": [
         { "title": "Console background", "client": "", "video": "40HgK8HAl1g", "did": "", "software": "" },
-        { "title": "Animation inspired by VoiceStudio", "client": "", "video": "ZhFM6LbmXlA", "did": "", "software": "" }
+        { "title": "Animation inspired by VoiceStudio", "client": "", "video": "ZhFM6LbmXlA", "did": "", "software": "" },
+        { "title": "Flowly SaaS Animation", "client": "", "video": "MboQ29bv4EY", "did": "", "software": "" }
       ]
     },
     {
@@ -116,7 +117,8 @@
         { "title": "Nature Elements Morphing", "client": "", "video": "RIgUilSQS44", "did": "Water, leaf and fire morph from one to the next in a seamless loop.", "software": "", "loop": true },
         { "title": "Match Cut", "client": "", "video": "CrEZ5EHI5lw", "did": "A match swings and turns into a sword, joined by a match cut transition.", "software": "" },
         { "title": "Eye Hypnosis", "client": "", "video": "oAtT6LjqcrQ", "did": "A looping animation where something new happens each time the eye opens.", "software": "", "loop": true },
-        { "title": "One Draws, the Other Erases", "client": "", "video": "kwR-2u7cbgQ", "did": "A looping animation where a pen draws a circle and a pencil erases it.", "software": "", "loop": true }
+        { "title": "One Draws, the Other Erases", "client": "", "video": "kwR-2u7cbgQ", "did": "A looping animation where a pen draws a circle and a pencil erases it.", "software": "", "loop": true },
+        { "title": "Flowly SaaS Animation", "client": "", "video": "MboQ29bv4EY", "did": "", "software": "" }
       ]
     },
     {
@@ -130,7 +132,7 @@
         { "title": "Self-improvement challenge", "client": "Brian Urban", "video": "A8opsKvTo7w", "image": "brian-urban-square.jpg", "did": "Cleaned up the audio and added sound effects and music.", "software": "" },
         { "title": "Valentine's Day Surprise", "client": "Personal project", "video": "PFPYDNSb1nY", "did": "", "software": "" },
         { "title": "Animation inspired by VoiceStudio", "client": "", "video": "ZhFM6LbmXlA", "did": "", "software": "" },
-        { "title": "Built for teams that ship", "client": "", "video": "MboQ29bv4EY", "did": "", "software": "" }
+        { "title": "Flowly SaaS Animation", "client": "", "video": "MboQ29bv4EY", "did": "", "software": "" }
       ]
     }
   ],
