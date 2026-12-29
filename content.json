@@ -96,8 +96,9 @@
           "title": "Character Rigging and Animation",
           "client": "",
           "video": "F7xrhBdqYp0",
-          "did": "Rigged and animated every character in the scene. Her eyes lead you to the notification, then her face and body react, while people walk by in the background and foreground.",
-          "software": ""
+          "did": "A looping scene where I rigged and animated every character. Her eyes lead you to the notification, then her face and body react, while people walk by in the background and foreground.",
+          "software": "",
+          "loop": true
         },
         {
           "title": "Animated scenes for a reel",
@@ -110,8 +111,9 @@
         },
         { "title": "Logo and mascot animation", "client": "Jelyn.Creates", "video": "9kA3JmX39cE", "did": "Animated the logo and mascot for a designer's brand.", "software": "" },
         { "title": "Animation inspired by VoiceStudio", "client": "", "video": "ZhFM6LbmXlA", "did": "", "software": "" },
-        { "title": "Card Symbols Morphing", "client": "", "video": "QuTWSuHgHHg", "did": "A smooth morphing animation of the four card suits.", "software": "After Effects" },
-        { "title": "Match Cut", "client": "", "video": "CrEZ5EHI5lw", "did": "A match swings and turns into a sword, joined by a match cut transition.", "software": "" }
+        { "title": "Card Symbols Morphing", "client": "", "video": "QuTWSuHgHHg", "did": "The four card suits morph into each other in a seamless loop, back to the first one.", "software": "After Effects", "loop": true },
+        { "title": "Match Cut", "client": "", "video": "CrEZ5EHI5lw", "did": "A match swings and turns into a sword, joined by a match cut transition.", "software": "" },
+        { "title": "Eye Hypnosis", "client": "", "video": "oAtT6LjqcrQ", "did": "A looping animation where something new happens each time the eye opens.", "software": "", "loop": true }
       ]
     },
     {

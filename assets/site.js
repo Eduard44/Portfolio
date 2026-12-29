@@ -28,7 +28,9 @@ document.querySelectorAll(".video").forEach((button) => {
   button.addEventListener("click", () => {
     if (playing) playing.frame.replaceWith(playing.button);
     const frame = document.createElement("iframe");
-    frame.src = `https://www.youtube-nocookie.com/embed/${button.dataset.video}?autoplay=1&rel=0&playsinline=1`;
+    const id = button.dataset.video;
+    const loop = "loop" in button.dataset ? `&loop=1&playlist=${id}` : "";
+    frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1${loop}`;
     frame.title = button.getAttribute("aria-label").replace("Play ", "");
     frame.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
     frame.allowFullscreen = true;

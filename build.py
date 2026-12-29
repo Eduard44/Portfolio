@@ -11,9 +11,9 @@ MAIL = f'mailto:{C["email"]}'
 PLAY = '<span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></svg></span>'
 
 
-def video(vid, title, img, shape):
+def video(vid, title, img, shape, loop=False):
     return (
-        f'<div class="frame {shape}"><button class="video" type="button" data-video="{e(vid)}" '
+        f'<div class="frame {shape}"><button class="video" type="button" data-video="{e(vid)}"{" data-loop" if loop else ""} '
         f'aria-label="Play {e(title)}"><img src="{img}" alt="">{PLAY}</button></div>'
     )
 
@@ -75,7 +75,7 @@ def worklist(root, skip=None):
 def project(p, page_shape):
     shape = p.get("shape", page_shape)
     if p["video"]:
-        media = video(p["video"], p["title"], f'../assets/img/{p["video"]}.jpg', shape)
+        media = video(p["video"], p["title"], f'../assets/img/{p["video"]}.jpg', shape, p.get("loop"))
     elif p.get("link"):
         media = (
             f'<div class="frame {shape}"><a class="still" href="{e(p["link"])}" aria-hidden="true" tabindex="-1">'
