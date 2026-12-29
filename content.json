@@ -75,7 +75,6 @@
       "shape": "square",
       "projects": [
         { "title": "Console background", "client": "", "video": "40HgK8HAl1g", "did": "", "software": "" },
-        { "title": "Valentine's Day Surprise", "client": "", "video": "", "did": "", "software": "" },
         { "title": "World Chess Championship", "client": "", "video": "", "did": "", "software": "" }
       ]
     },
@@ -85,6 +84,7 @@
       "text": "Illustrations and characters brought to life, from short loops to full scenes.",
       "shape": "square",
       "projects": [
+        { "title": "Valentine's Day Surprise", "client": "Personal project", "video": "PFPYDNSb1nY", "did": "", "software": "" },
         { "title": "Mascot loop", "client": "Jelyn.Creates", "video": "9kA3JmX39cE", "did": "", "software": "" },
         { "title": "Animation inspired by VoiceStudio", "client": "", "video": "ZhFM6LbmXlA", "did": "", "software": "" }
       ]
