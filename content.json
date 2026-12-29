@@ -20,9 +20,18 @@
         {
           "title": "I Returned to This Abandoned Place",
           "client": "Ryan Rigby",
-          "video": "",
+          "video": "yhWBACdNjnk",
           "did": "Sourced and edited the visuals and sound effects, tightened the footage and added subtitles.",
-          "software": ""
+          "software": "",
+          "small": true
+        },
+        {
+          "title": "We Raced in the Parking Lot",
+          "client": "Ryan Rigby",
+          "video": "esQ2MvuMtSc",
+          "did": "",
+          "software": "",
+          "small": true
         }
       ]
     },

@@ -77,7 +77,8 @@ def project(p, shape):
         media = video(p["video"], p["title"], f'../assets/img/{p["video"]}.jpg', shape)
     else:
         media = f'<div class="frame {shape} empty"><span>Video coming soon</span></div>'
-    out = [f'<article class="project">{media}<h2>{e(p["title"])}</h2>']
+    small = " small" if p.get("small") else ""
+    out = [f'<article class="project{small}">{media}<h2>{e(p["title"])}</h2>']
     if p["client"]:
         out.append(f'<p class="client">{e(p["client"])}</p>')
     if p["did"]:
