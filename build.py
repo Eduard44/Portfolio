@@ -97,6 +97,19 @@ def project(p, page_shape):
     return "".join(out) + "</article>"
 
 
+def featured():
+    out = []
+    for f in C["featured"]:
+        page = next(p for p in PAGES if p["slug"] == f["page"])
+        item = next(x for x in page["projects"] if x["video"] == f["video"])
+        img = f'assets/img/{f.get("image") or item.get("image") or item["video"] + ".jpg"}'
+        out.append(
+            f'<article class="project">{video(item["video"], item["title"], img, "square", item.get("loop"))}'
+            f'<h3>{e(item["title"])}</h3><p class="client"><a href="{page["slug"]}/">{e(page["title"])}</a></p></article>'
+        )
+    return f'<div class="grid squares">{"".join(out)}</div>'
+
+
 def home():
     name = "".join(f'<span style="--i:{i}">{c}</span>' for i, c in enumerate("Eduard"))
     reviews = "".join(
@@ -118,7 +131,8 @@ def home():
 <section class="intro" aria-label="Introduction video">
 {video(C["intro"], "my 15-second introduction", "assets/img/intro.jpg", "wide")}
 </section>
-<section class="block"><h2>Work</h2>{worklist("")}</section>
+<section class="block"><h2>Selected work</h2>{featured()}</section>
+<section class="block"><h2>All work</h2>{worklist("")}</section>
 <section class="block"><h2>Reviews</h2><div class="reviews">{reviews}</div></section>
 <section class="block"><h2>About</h2><div class="about">
 <img src="assets/img/eduard.jpg" width="590" height="590" alt="Eduard with a camera strap around his neck" loading="lazy">

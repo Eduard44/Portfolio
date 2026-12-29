@@ -3,6 +3,12 @@
   "upwork": "https://www.upwork.com/freelancers/~01428de102a3848570",
   "fiverr": "",
   "intro": "8MZI8dGMf3o",
+  "featured": [
+    { "page": "short-form", "video": "xiMx0lyE8Zk", "image": "cinema-scene.jpg" },
+    { "page": "long-form", "video": "A8opsKvTo7w", "image": "brian-urban-square.jpg" },
+    { "page": "animation", "video": "F7xrhBdqYp0" },
+    { "page": "motion-graphics", "video": "MboQ29bv4EY" }
+  ],
   "pages": [
     {
       "slug": "long-form",
