@@ -96,7 +96,7 @@ def home():
         for r in C["reviews"]
     )
     resume = (
-        '<a class="textlink" href="assets/resume.pdf" download>Download resume</a>'
+        '<a class="textlink" href="assets/resume.pdf" download="Eduard-Milushev-CV.pdf">Download resume</a>'
         if (ROOT / "assets/resume.pdf").exists()
         else ""
     )
@@ -112,7 +112,7 @@ def home():
 <section class="block"><h2>Reviews</h2><div class="reviews">{reviews}</div></section>
 <section class="block"><h2>About</h2><div class="about">
 <img src="assets/img/eduard.jpg" width="590" height="590" alt="Eduard with a camera strap around his neck" loading="lazy">
-<div><p class="large">I'm Eduard Milushev, a video editor with 6+ years of experience helping creators and businesses make videos people want to watch.</p>
+<div><p class="large">I'm Eduard Milushev, a video editor with 8+ years of experience helping creators and businesses make videos people want to watch.</p>
 <p>I focus on clean edits, strong pacing and visuals that hold attention.</p>
 <p>I work in After Effects, DaVinci Resolve, Premiere Pro and CapCut.</p>{resume}</div>
 </div></section>"""
