@@ -49,6 +49,14 @@
       "shape": "tall",
       "projects": [
         {
+          "id": "freelance-digital-marketing",
+          "title": "How Does Freelance Digital Marketing Work?",
+          "client": "",
+          "video": "xiMx0lyE8Zk",
+          "did": "Shaped the story and pacing, and added sound design and small zooms. Made all the motion graphics, subtitles and animated scenes from scratch.",
+          "software": "After Effects, DaVinci Resolve"
+        },
+        {
           "title": "What Is Success?",
           "client": "Podcast with Chef Akmal Anuar",
           "video": "tjpHwOO_Bpw",
@@ -62,9 +70,8 @@
           "did": "Edited with subtitles, B-roll and background music.",
           "software": "DaVinci Resolve"
         },
+        { "title": "Tour A, El Nido", "client": "Travel vlog, my own channel", "video": "NnRX1hec2PM", "did": "", "software": "" },
         { "title": "Get Promoted Within 6 Months", "client": "", "video": "", "did": "", "software": "" },
-        { "title": "Freelance digital marketing", "client": "", "video": "", "did": "", "software": "" },
-        { "title": "Tour A, El Nido", "client": "Travel vlog, my own channel", "video": "ZI4mzpXrAJA", "did": "", "software": "", "shape": "wide" },
         { "title": "Ballet ad", "client": "", "video": "", "did": "", "software": "" }
       ]
     },
@@ -85,6 +92,15 @@
       "shape": "square",
       "projects": [
         { "title": "Valentine's Day Surprise", "client": "Personal project", "video": "PFPYDNSb1nY", "did": "", "software": "" },
+        {
+          "title": "Animated scenes for a reel",
+          "client": "",
+          "video": "",
+          "image": "cinema-scene.jpg",
+          "link": "../short-form/#freelance-digital-marketing",
+          "did": "Animated from scratch in After Effects.",
+          "software": ""
+        },
         { "title": "Logo and mascot animation", "client": "Jelyn.Creates", "video": "9kA3JmX39cE", "did": "Animated the logo and mascot for a designer's brand.", "software": "" },
         { "title": "Animation inspired by VoiceStudio", "client": "", "video": "ZhFM6LbmXlA", "did": "", "software": "" }
       ]

@@ -76,16 +76,24 @@ def project(p, page_shape):
     shape = p.get("shape", page_shape)
     if p["video"]:
         media = video(p["video"], p["title"], f'../assets/img/{p["video"]}.jpg', shape)
+    elif p.get("link"):
+        media = (
+            f'<div class="frame {shape}"><a class="still" href="{e(p["link"])}" aria-hidden="true" tabindex="-1">'
+            f'<img src="../assets/img/{e(p["image"])}" alt=""></a></div>'
+        )
     else:
         media = f'<div class="frame {shape} empty"><span>Video coming soon</span></div>'
     small = " small" if p.get("small") else " full" if shape != page_shape else ""
-    out = [f'<article class="project{small}">{media}<h2>{e(p["title"])}</h2>']
+    anchor = f' id="{e(p["id"])}"' if p.get("id") else ""
+    out = [f'<article class="project{small}"{anchor}>{media}<h2>{e(p["title"])}</h2>']
     if p["client"]:
         out.append(f'<p class="client">{e(p["client"])}</p>')
     if p["did"]:
         out.append(f'<p>{e(p["did"])}</p>')
     if p["software"]:
         out.append(f'<p class="client">{e(p["software"])}</p>')
+    if p.get("link"):
+        out.append(f'<p><a class="textlink" href="{e(p["link"])}">Watch the full edit</a></p>')
     return "".join(out) + "</article>"
 
 
