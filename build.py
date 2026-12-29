@@ -72,12 +72,13 @@ def worklist(root, skip=None):
     return f'<ul class="worklist">{rows}</ul>'
 
 
-def project(p, shape):
+def project(p, page_shape):
+    shape = p.get("shape", page_shape)
     if p["video"]:
         media = video(p["video"], p["title"], f'../assets/img/{p["video"]}.jpg', shape)
     else:
         media = f'<div class="frame {shape} empty"><span>Video coming soon</span></div>'
-    small = " small" if p.get("small") else ""
+    small = " small" if p.get("small") else " full" if shape != page_shape else ""
     out = [f'<article class="project{small}">{media}<h2>{e(p["title"])}</h2>']
     if p["client"]:
         out.append(f'<p class="client">{e(p["client"])}</p>')

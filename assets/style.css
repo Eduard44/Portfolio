@@ -166,6 +166,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .wides .project:not(.small) { grid-column: 1 / -1; }
 .squares { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .talls { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.project.full { grid-column: 1 / -1; }
 .project h2 { margin-top: 1.25rem; font-size: 1.375rem; line-height: 1.25; font-weight: 700; }
 .project p { max-width: 38em; margin-top: .4rem; }
 .project .client { color: var(--soft); margin-top: .15rem; }
