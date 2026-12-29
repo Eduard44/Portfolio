@@ -1,0 +1,139 @@
+"""Builds the site pages from content.json. Run: python build.py"""
+import json
+from html import escape as e
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+C = json.loads((ROOT / "content.json").read_text(encoding="utf-8"))
+PAGES = C["pages"]
+MAIL = f'mailto:{C["email"]}'
+
+PLAY = '<span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></svg></span>'
+
+
+def video(vid, title, img, shape):
+    return (
+        f'<div class="frame {shape}"><button class="video" type="button" data-video="{e(vid)}" '
+        f'aria-label="Play {e(title)}"><img src="{img}" alt="">{PLAY}</button></div>'
+    )
+
+
+def layout(root, title, desc, current, main):
+    nav = "".join(
+        f'<a href="{root}{p["slug"]}/"{" aria-current=page" if p["slug"] == current else ""}>{e(p["title"])}</a>'
+        for p in PAGES
+    )
+    links = "".join(
+        f'<a href="{e(C[k])}" rel="noopener" target="_blank">{n}</a>'
+        for k, n in (("upwork", "Upwork"), ("fiverr", "Fiverr"))
+        if C[k]
+    )
+    return f"""<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="{root}assets/img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="{root}assets/fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{root}assets/style.css">
+<script>try{{document.documentElement.dataset.theme=localStorage.getItem("theme")||"dark"}}catch(e){{}}</script>
+<script src="{root}assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<a class="logo" href="{root or './'}">Eduard Creatives</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Work">{nav}</nav>
+<button class="theme" type="button">Light</button>
+</header>
+<main id="main">
+{main}
+</main>
+<footer class="contact" id="contact">
+<h2>Have a project in mind?</h2>
+<a class="button" href="{MAIL}">Email me</a>
+<p class="address"><a href="{MAIL}">{e(C["email"])}</a>{links}</p>
+</footer>
+</body>
+</html>
+"""
+
+
+def worklist(root, skip=None):
+    rows = "".join(
+        f'<li><a href="{root}{p["slug"]}/">{e(p["title"])}</a></li>' for p in PAGES if p["slug"] != skip
+    )
+    return f'<ul class="worklist">{rows}</ul>'
+
+
+def project(p, shape):
+    if p["video"]:
+        media = video(p["video"], p["title"], f'../assets/img/{p["video"]}.jpg', shape)
+    else:
+        media = f'<div class="frame {shape} empty"><span>Video coming soon</span></div>'
+    out = [f'<article class="project">{media}<h2>{e(p["title"])}</h2>']
+    if p["client"]:
+        out.append(f'<p class="client">{e(p["client"])}</p>')
+    if p["did"]:
+        out.append(f'<p>{e(p["did"])}</p>')
+    if p["software"]:
+        out.append(f'<p class="client">{e(p["software"])}</p>')
+    return "".join(out) + "</article>"
+
+
+def home():
+    name = "".join(f'<span style="--i:{i}">{c}</span>' for i, c in enumerate("Eduard"))
+    reviews = "".join(
+        f'<figure><blockquote>{e(r["text"])}</blockquote><figcaption>{e(r["name"])}'
+        + (f'<span>{e(r["company"])}</span>' if r["company"] else "")
+        + "</figcaption></figure>"
+        for r in C["reviews"]
+    )
+    resume = (
+        '<a class="textlink" href="assets/resume.pdf" download>Download resume</a>'
+        if (ROOT / "assets/resume.pdf").exists()
+        else ""
+    )
+    return f"""<section class="hero">
+<h1 aria-label="Eduard"><span aria-hidden="true">{name}</span></h1>
+<div class="lead"><p>I edit videos, animate and design sound for creators and brands.</p>
+<a class="button" href="{MAIL}">Email me</a></div>
+</section>
+<section class="intro" aria-label="Introduction video">
+{video(C["intro"], "my 15-second introduction", "assets/img/intro.jpg", "wide")}
+</section>
+<section class="block"><h2>Work</h2>{worklist("")}</section>
+<section class="block"><h2>Reviews</h2><div class="reviews">{reviews}</div></section>
+<section class="block"><h2>About</h2><div class="about">
+<img src="assets/img/eduard.jpg" width="590" height="590" alt="Eduard with a camera strap around his neck" loading="lazy">
+<div><p class="large">I'm Eduard Milushev, a video editor with 6+ years of experience helping creators and businesses make videos people want to watch.</p>
+<p>I focus on clean edits, strong pacing and visuals that hold attention.</p>
+<p>I work in After Effects, DaVinci Resolve, Premiere Pro and CapCut.</p>{resume}</div>
+</div></section>"""
+
+
+def write(path, html):
+    path.parent.mkdir(exist_ok=True)
+    path.write_text(html, encoding="utf-8", newline="\n")
+
+
+write(
+    ROOT / "index.html",
+    layout("", "Eduard, video editor and motion designer",
+           "Video editing, motion graphics, animation and sound design by Eduard Milushev.", None, home()),
+)
+for p in PAGES:
+    body = (
+        f'<section class="pagehead"><h1>{e(p["title"])}</h1><p>{e(p["text"])}</p></section>'
+        f'<section class="grid {p["shape"]}s">{"".join(project(x, p["shape"]) for x in p["projects"])}</section>'
+        f'<section class="block"><h2>More work</h2>{worklist("../", p["slug"])}</section>'
+    )
+    write(ROOT / p["slug"] / "index.html",
+          layout("../", f'{p["title"]} | Eduard Creatives', p["text"], p["slug"], body))
+print("Built", len(PAGES) + 1, "pages")

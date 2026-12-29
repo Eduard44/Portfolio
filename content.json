@@ -1,0 +1,89 @@
+{
+  "email": "eduardcreativess@gmail.com",
+  "upwork": "",
+  "fiverr": "",
+  "intro": "8MZI8dGMf3o",
+  "pages": [
+    {
+      "slug": "long-form",
+      "title": "Long-form",
+      "text": "Long videos that are easy to watch from start to finish. Clean cuts, good pacing and clear storytelling.",
+      "shape": "wide",
+      "projects": [
+        {
+          "title": "Self-improvement challenge",
+          "client": "Brian Urban",
+          "video": "",
+          "did": "Shaped the story, designed visuals to match the brand, cleaned up the audio and added sound effects and music.",
+          "software": ""
+        },
+        {
+          "title": "I Returned to This Abandoned Place",
+          "client": "Ryan Rigby",
+          "video": "",
+          "did": "Sourced and edited the visuals and sound effects, tightened the footage and added subtitles.",
+          "software": ""
+        }
+      ]
+    },
+    {
+      "slug": "short-form",
+      "title": "Short-form",
+      "text": "Short videos for TikTok, Reels and YouTube Shorts. Fast edits and captions that hold attention.",
+      "shape": "tall",
+      "projects": [
+        { "title": "Get Promoted Within 6 Months", "client": "", "video": "", "did": "", "software": "" },
+        { "title": "Tour A, El Nido", "client": "", "video": "", "did": "", "software": "" },
+        { "title": "Freelance digital marketing", "client": "", "video": "", "did": "", "software": "" },
+        { "title": "Ballet ad", "client": "", "video": "", "did": "", "software": "" }
+      ]
+    },
+    {
+      "slug": "motion-graphics",
+      "title": "Motion graphics",
+      "text": "Moving type, shapes and graphics that make an idea clear. Made for intros, ads and explainers.",
+      "shape": "square",
+      "projects": [
+        { "title": "Console background", "client": "", "video": "40HgK8HAl1g", "did": "", "software": "" },
+        { "title": "Valentine's Day Surprise", "client": "", "video": "", "did": "", "software": "" },
+        { "title": "World Chess Championship", "client": "", "video": "", "did": "", "software": "" }
+      ]
+    },
+    {
+      "slug": "animation",
+      "title": "Animation",
+      "text": "Illustrations and characters brought to life, from short loops to full scenes.",
+      "shape": "square",
+      "projects": [
+        { "title": "Mascot loop", "client": "Jelyn.Creates", "video": "9kA3JmX39cE", "did": "", "software": "" },
+        { "title": "Animation inspired by VoiceStudio", "client": "", "video": "ZhFM6LbmXlA", "did": "", "software": "" }
+      ]
+    },
+    {
+      "slug": "sound-design",
+      "title": "Sound design",
+      "text": "Effects, ambience and music that match the mood and give every movement weight. Best with headphones.",
+      "shape": "square",
+      "projects": [
+        { "title": "Built for teams that ship", "client": "", "video": "MboQ29bv4EY", "did": "", "software": "" }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Daniel Latto",
+      "company": "",
+      "text": "I have worked with Eduard for such a long time as my personal video editor. I am his first client and we still work to this day. He is extremely loyal and has helped me out many times when I needed him to edit for me. From when he was just editing for my YouTube channel to now where I run a SMM advertisement online company, he stuck through. I couldn't recommend him enough."
+    },
+    {
+      "name": "Tim Oldiges",
+      "company": "Headgate",
+      "text": "We have been working with Eduard Milushev for many years in the field of video editing now. We are always stunned about his flexibility, customer centric attitude and his fast response rate. He is a trustworthy service provider who delivers great value for the right price. We can definitely recommend working with Eduard."
+    },
+    {
+      "name": "Tim Dennis",
+      "company": "Give me 20 Life",
+      "text": "Eduard is a professional video editor and is great to work with. He actively listens and is transparent in our business practices."
+    }
+  ]
+}
