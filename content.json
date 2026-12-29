@@ -93,6 +93,13 @@
       "projects": [
         { "title": "Valentine's Day Surprise", "client": "Personal project", "video": "PFPYDNSb1nY", "did": "", "software": "" },
         {
+          "title": "Character Rigging and Animation",
+          "client": "",
+          "video": "F7xrhBdqYp0",
+          "did": "Rigged and animated every character in the scene. Her eyes lead you to the notification, then her face and body react, while people walk by in the background and foreground.",
+          "software": ""
+        },
+        {
           "title": "Animated scenes for a reel",
           "client": "",
           "video": "",
