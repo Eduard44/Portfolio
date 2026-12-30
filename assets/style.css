@@ -181,6 +181,18 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .address a { text-decoration: none; }
 .address a:hover { color: var(--fg); }
 
+/* The ways to email, on a computer */
+.mail { margin: auto; width: min(28rem, 92vw); padding: 2rem 2.25rem 2.25rem; border: 1px solid var(--line); background: var(--bg); color: var(--fg); }
+.mail::backdrop { background: rgb(0 0 0 / .7); }
+.mail h2 { font-size: 1.5rem; line-height: 1.25; font-weight: 700; }
+.mail-address { margin: .5rem 0 1.25rem; font-size: 1.1875rem; overflow-wrap: anywhere; user-select: all; }
+.mail .copy { width: 100%; }
+.mail .copy + p { margin-top: 1.75rem; color: var(--soft); }
+.mail ul { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; list-style: none; padding: 0; margin-top: .5rem; font-weight: 500; }
+.mail li a { text-underline-offset: .3em; }
+.close { position: absolute; top: .75rem; right: 1.25rem; padding: .5rem 0; }
+.close:hover { text-decoration: underline; text-underline-offset: .3em; }
+
 /* Soft fade as sections scroll in, where supported */
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
